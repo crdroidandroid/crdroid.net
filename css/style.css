@@ -663,7 +663,7 @@ section {
 
 .deviceimage img {
   height: 225px;
-  width: auto;
+  max-width: 290px;
   padding-top: 10px;
   opacity: 0;
   animation: pulse 2s infinite;
